@@ -1,5 +1,7 @@
 # ProfitChat Review 2027: Facebook & Instagram Autoresponder
 
+![ProfitChat Review 2027](images/profitchat-review.webp)
+
 ProfitChat is an AI-driven chatbot and live chat tool built for businesses that sell through Facebook and Instagram. It combines autoresponders, sales funnels, and ready-made templates so small teams can answer customers and close sales inside Messenger and Instagram DMs without hiring extra support staff.
 
 👉 [Get ProfitChat here](https://toolsprozone.com/go/profitchat)
