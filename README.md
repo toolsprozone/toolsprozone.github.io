@@ -5,6 +5,7 @@ Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.c
 ## Latest guides
 
 - [ProfitChat Review 2027: Facebook & Instagram Autoresponder](posts/profitchat-review.md)
+- [AzonAgent Review 2027: Kindle, Paperback & Audiobook in One](posts/azonagent-review.md)
 
 ## About
 
