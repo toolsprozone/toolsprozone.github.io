@@ -4,6 +4,7 @@ Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.c
 
 ## Latest guides
 
+- [GeminAI 3 Review 2027: One Dashboard, 100+ AI Models?](posts/geminai-3-review.md)
 - [ClaudHub Review 2027: Opus, Sonnet & Haiku in One Dashboard](posts/claudhub-review.md)
 - [GrokMAX Review 2027: Grok 4.2, SuperGrok Heavy & Live X Data](posts/grokmax-review.md)
 - [BookFlipper Review 2027: AI KDP Publishing in One Dashboard](posts/bookflipper-review.md)
