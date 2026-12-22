@@ -4,6 +4,7 @@ Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.c
 
 ## Latest guides
 
+- [GeminAi3.1 MAX Review 2027: Gemini 3.1 Ultra, One Dashboard](posts/geminai3-1-max-review.md)
 - [Anthropiq Review 2027: Creator Scorecard, Price & Risks](posts/anthropiq-review.md)
 - [Book AIccelerator Review 2027: AI KDP Publishing?](posts/book-aiccelerator-review.md)
 - [GeminAI 3 Review 2027: One Dashboard, 100+ AI Models?](posts/geminai-3-review.md)
