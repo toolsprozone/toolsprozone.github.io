@@ -4,6 +4,7 @@ Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.c
 
 ## Latest guides
 
+- [Cynema AI 2.0 Review 2027: 50+ AI Video Engines in One?](posts/cynema-ai-2-0-review.md)
 - [GeminAi3.1 MAX Review 2027: Gemini 3.1 Ultra, One Dashboard](posts/geminai3-1-max-review.md)
 - [Anthropiq Review 2027: Creator Scorecard, Price & Risks](posts/anthropiq-review.md)
 - [Book AIccelerator Review 2027: AI KDP Publishing?](posts/book-aiccelerator-review.md)
