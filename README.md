@@ -3,6 +3,8 @@
 Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.com/) — real pricing, pros & cons, and comparisons.
 
 ## Latest guides
+
+- [FaithForge AI Review 2027: Faith Content With 200+ Templates](posts/faithforge-ai-review.md)
 - [AI YouTube Channel Maker Review 2027: Faceless Channels?](posts/ai-youtube-channel-maker-review.md)
 - [Ai Movie Director Review 2027: Idea to Movie in Minutes?](posts/ai-movie-director-review.md)
 - [Chat-5.2 AI Review 2027: Chatbot, Content & CRM in One Login](posts/chat-5-2-ai-review.md)
