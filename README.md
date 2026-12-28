@@ -4,6 +4,7 @@ Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.c
 
 ## Latest guides
 
+- [GrokPrime AI Review 2027: One Login, Grok 4.5 & More Models](posts/grokprime-ai-review.md)
 - [FaithForge AI Review 2027: Faith Content With 200+ Templates](posts/faithforge-ai-review.md)
 - [AI YouTube Channel Maker Review 2027: Faceless Channels?](posts/ai-youtube-channel-maker-review.md)
 - [Ai Movie Director Review 2027: Idea to Movie in Minutes?](posts/ai-movie-director-review.md)
