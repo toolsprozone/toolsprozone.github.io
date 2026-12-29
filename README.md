@@ -1,9 +1,10 @@
 # ToolsProZone Guides
 
-Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.com/) — real pricing, pros & cons, and comparisons.
+Honest AI tool guides and reviews from [ToolsProZone.com](https://toolsprozone.com/) — real pricing, pros & cons.
 
 ## Latest guides
 
+- [ClawBook Review 2027: Publish Kindle Books Faster, $17 Agent](posts/clawbook-review.md)
 - [GrokPrime AI Review 2027: One Login, Grok 4.5 & More Models](posts/grokprime-ai-review.md)
 - [FaithForge AI Review 2027: Faith Content With 200+ Templates](posts/faithforge-ai-review.md)
 - [AI YouTube Channel Maker Review 2027: Faceless Channels?](posts/ai-youtube-channel-maker-review.md)
